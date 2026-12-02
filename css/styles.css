@@ -1,0 +1,65 @@
+body { font-family: "Montserrat", sans-serif; color: #212529; }
+h1 { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 3rem; line-height: 1.5; }
+h2 { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 3rem; line-height: 1.5; overflow-wrap: anywhere; }
+h3 { font-weight: 700; font-size: 1.5rem; }
+p { color: #8f8f8f; line-height: 1.6; }
+#title { background-color: #ff3c68; color: #fff; overflow: hidden; }
+.title-container { padding: 3% 15% 7%; }
+.navbar { padding-bottom: 4.5rem; }
+.navbar-brand { font-family: "Ubuntu", sans-serif; font-size: 2.5rem; font-weight: bold; }
+.navbar-brand, .navbar-brand:hover, .navbar-brand:focus { color: #fff; }
+.nav-item { padding: 0 18px; }
+.nav-link { font-family: "Montserrat", sans-serif; font-weight: 300; font-size: 1.2rem; color: rgba(255,255,255,.75); }
+.nav-link:hover, .nav-link:focus { color: #fff; }
+.navbar-toggler { color: white; border: 1px solid rgba(255,255,255,.6); padding: .5rem .75rem; }
+.download-button { margin: 5% 3% 0 5%; }
+.phone-column { position: relative; min-height: 340px; }
+.title-image { width: 60%; transform: rotate(25deg); position: absolute; right: 15%; top: 0; }
+#features { padding: 7% 10%; background: #fff; position: relative; text-align: center; }
+.feature { padding: 3% 4%; }
+.feature-icon { font-size: 4rem; color: #ef8172; margin-bottom: 1rem; }
+#testimonials { text-align: center; background: #ef8172; color: #fff; }
+.carousel-item { padding: 7% 15%; }
+/* Пункты 5–8 и 11 блока отзывов: значения сохранены буквально.
+   content-box оставляет ширину самого фото равной 10%, даже с padding.
+   Маска скругляет содержимое изображения независимо от прозрачных отступов. */
+.testimonial-image {
+ width: 10%; border-radius: 50%; margin: 20px; padding: 7% 15%;
+ box-sizing: content-box; vertical-align: middle;
+ -webkit-mask-image: radial-gradient(circle closest-side, #000 99%, transparent 100%);
+ mask-image: radial-gradient(circle closest-side, #000 99%, transparent 100%);
+ -webkit-mask-origin: content-box; mask-origin: content-box;
+ -webkit-mask-clip: content-box; mask-clip: content-box;
+ -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+}
+#press { background: #ef8172; text-align: center; padding-bottom: 3%; }
+.press-logo { width: 15%; margin: 20px 20px 50px; }
+#pricing { padding: 7%; text-align: center; }
+/* В Bootstrap 5 нет card-deck: одноимённый контейнер реализован через CSS Grid. */
+.card-deck { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+.pricing-column { min-width: 0; }
+.card { height: 100%; }
+.card-body { display: flex; flex-direction: column; }
+.card-body .btn { margin-top: auto; }
+@media (max-width: 991.98px) { .card-deck { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575.98px) { .card-deck { grid-template-columns: 1fr; } }
+.card-header { padding: 1rem; }
+.card-header h3 { margin: 0; }
+.card-body { padding: 1.5rem; }
+#cta { padding: 7% 15%; background: #ff3c68; color: #fff; text-align: center; }
+
+#footer { padding: 7% 15%; text-align: center; }
+.social-icons i { margin: 0 10px 20px; }
+@media (max-width: 991.98px) {
+ .title-container { padding: 5% 8% 10%; text-align: center; }
+ .navbar { padding-bottom: 2rem; text-align: left; }
+ .nav-item { padding: 5px 0; }
+ .phone-column { min-height: 0; padding-top: 3rem; }
+ .title-image { position: static; max-width: 260px; }
+ #title { overflow: hidden; }
+ h1 { font-size: 2.3rem; }
+
+
+ .carousel-item { padding: 12% 15%; }
+ .feature { padding: 2rem 1rem; }
+}

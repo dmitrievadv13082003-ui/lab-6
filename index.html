@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TinDog</title>
+<!-- Bootstrap 5.1.3 and Font Awesome 5.0.13 from the sources in the assignment, saved locally. -->
+<link rel="stylesheet" href="vendor/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/fontawesome.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<section id="title">
+<div class="container-fluid title-container">
+<!-- Nav Bar -->
+<nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+<a class="navbar-brand" href="#title">tindog</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+<i class="fas fa-bars" aria-hidden="true">
+</i>
+</button>
+<div class="collapse navbar-collapse" id="navigation">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+<a class="nav-link" href="#footer">Contact</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#pricing">Pricing</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#cta">Download</a>
+</li>
+</ul>
+</div>
+</nav>
+<!-- Title -->
+<div class="row">
+<div class="col-lg-6">
+<h1>Meet new and interesting dogs nearby.</h1>
+<button type="button" class="btn btn-dark btn-lg download-button" data-bs-toggle="modal" data-bs-target="#downloadModal">
+<i class="fab fa-apple" aria-hidden="true">
+</i> Download</button>
+<button type="button" class="btn btn-outline-light btn-lg download-button" data-bs-toggle="modal" data-bs-target="#downloadModal">
+<i class="fab fa-google-play" aria-hidden="true">
+</i> Download</button>
+</div>
+<div class="col-lg-6 phone-column">
+<img class="title-image" src="images/iphone6.png" alt="TinDog app displayed on an iPhone">
+</div>
+</div>
+</div>
+</section>
+<!-- Features -->
+<section id="features">
+<div class="container">
+<div class="row">
+<div class="col-lg-4 feature">
+<i class="fas fa-check-circle feature-icon" aria-hidden="true">
+</i>
+<h3>Easy to use.</h3>
+<p>So easy to use, even your dog could do it.</p>
+</div>
+<div class="col-lg-4 feature">
+<i class="fas fa-bullseye feature-icon" aria-hidden="true">
+</i>
+<h3>Elite Clientele</h3>
+<p>We have all the dogs, the greatest dogs.</p>
+</div>
+<div class="col-lg-4 feature">
+<i class="fas fa-heart feature-icon" aria-hidden="true">
+</i>
+<h3>Guaranteed to work.</h3>
+<p>Find the love of your dog's life or your money back.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section id="testimonials">
+<div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<h2>I no longer have to sniff other dogs for love. I've found the hottest Corgi on TinDog. Woof.</h2>
+<img class="testimonial-image" src="images/dog-img.jpg" alt="Pebbles the dog">
+<em>Pebbles, New York</em>
+</div>
+<div class="carousel-item">
+<h2>My dog used to be so lonely, but with TinDog's help, they've found the love of their life. I think.</h2>
+<img class="testimonial-image" src="images/lady-img.jpg" alt="Beverly">
+<em>Beverly, Illinois</em>
+</div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon" aria-hidden="true">
+</span>
+<span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon" aria-hidden="true">
+</span>
+<span class="visually-hidden">Next</span>
+</button>
+</div>
+</section>
+<!-- Press -->
+<section id="press" aria-label="Featured in">
+<img class="press-logo" src="images/TechCrunch.png" alt="TechCrunch">
+<img class="press-logo" src="images/tnw.png" alt="The Next Web">
+<img class="press-logo" src="images/bizinsider.png" alt="Business Insider">
+<img class="press-logo" src="images/mashable.png" alt="Mashable">
+</section>
+<!-- Pricing -->
+<section id="pricing">
+<h2>A Plan for Every Dog's Needs</h2>
+<p>Simple and affordable price plans for your and your dog.</p>
+<!-- card-deck сохранён по методичке; его адаптивная сетка определена в styles.css. -->
+<div class="card-deck">
+<div class="pricing-column">
+<article class="card">
+<div class="card-header">
+<h3>Chihuahua</h3>
+</div>
+<div class="card-body">
+<h2>Free</h2>
+<p>5 Matches Per Day</p>
+<p>10 Messages Per Day</p>
+<p>Unlimited App Usage</p>
+<button type="button" class="btn btn-lg w-100 btn-outline-dark" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up<span class="visually-hidden"> — Chihuahua</span>
+</button>
+</div>
+</article>
+</div>
+<div class="pricing-column">
+<article class="card">
+<div class="card-header">
+<h3>Labrador</h3>
+</div>
+<div class="card-body">
+<h2>$49 / mo</h2>
+<p>Unlimited Matches</p>
+<p>Unlimited Messages</p>
+<p>Unlimited App Usage</p>
+<button type="button" class="btn btn-lg w-100 btn-dark" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up<span class="visually-hidden"> — Labrador</span>
+</button>
+</div>
+</article>
+</div>
+<div class="pricing-column">
+<article class="card">
+<div class="card-header">
+<h3>Mastiff</h3>
+</div>
+<div class="card-body">
+<h2>$99 / mo</h2>
+<p>Priority Listing</p>
+<p>Unlimited Matches</p>
+<p>Unlimited Messages</p>
+<p>Unlimited App Usage</p>
+<button type="button" class="btn btn-lg w-100 btn-dark" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up<span class="visually-hidden"> — Mastiff</span>
+</button>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section id="cta">
+<h2>Find the True Love of Your Dog's Life Today.</h2>
+<button type="button" class="btn btn-dark btn-lg download-button" data-bs-toggle="modal" data-bs-target="#downloadModal">
+<i class="fab fa-apple" aria-hidden="true">
+</i> Download</button>
+<button type="button" class="btn btn-outline-light btn-lg download-button" data-bs-toggle="modal" data-bs-target="#downloadModal">
+<i class="fab fa-google-play" aria-hidden="true">
+</i> Download</button>
+</section>
+<!-- Footer -->
+<footer id="footer">
+<div class="social-icons" aria-label="Social networks">
+<i class="fab fa-facebook-f" aria-label="Facebook">
+</i>
+<i class="fab fa-twitter" aria-label="Twitter">
+</i>
+<i class="fab fa-instagram" aria-label="Instagram">
+</i>
+<i class="fas fa-envelope" aria-label="Email">
+</i>
+</div>
+<p>© Copyright 2018 TinDog</p>
+</footer>
+<div class="modal fade" id="downloadModal" tabindex="-1" aria-labelledby="downloadHeading" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h3 class="modal-title fs-5" id="downloadHeading">TinDog demo</h3>
+<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+</button>
+</div>
+<div class="modal-body">This is a student website layout. The app is not available for download.</div>
+</div>
+</div>
+</div>
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupHeading" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h3 class="modal-title fs-5" id="signupHeading">TinDog demo</h3>
+<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+</button>
+</div>
+<div class="modal-body">This is a student website layout. Registration is not connected.</div>
+</div>
+</div>
+</div>
+<script src="vendor/bootstrap.bundle.min.js">
+</script>
+</body>
+</html>
